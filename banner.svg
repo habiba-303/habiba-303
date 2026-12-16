@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1000 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120b1a"/>
+      <stop offset="1" stop-color="#2a1740"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name { font: 700 56px 'Segoe UI', Arial, sans-serif; fill: #f1e8fa; opacity: 0; animation: fade 1.6s ease forwards; }
+    .role { font: 400 24px 'Segoe UI', Arial, sans-serif; fill: #b388d9; opacity: 0; animation: fade 1.6s ease 0.8s forwards; }
+    .line { stroke: #b388d9; stroke-width: 3; stroke-dasharray: 360; stroke-dashoffset: 360; animation: draw 1.4s ease 0.4s forwards; }
+    .dot { fill: #b388d9; opacity: 0.35; animation: float 4s ease-in-out infinite; }
+    .d2 { animation-delay: 1s; } .d3 { animation-delay: 2s; }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  </style>
+  <rect width="1000" height="240" fill="url(#bg)"/>
+  <circle class="dot" cx="820" cy="70" r="6"/>
+  <circle class="dot d2" cx="880" cy="150" r="9"/>
+  <circle class="dot d3" cx="760" cy="180" r="5"/>
+  <circle class="dot d2" cx="930" cy="60" r="4"/>
+  <text class="name" x="60" y="115">Habiba Mohamed</text>
+  <line class="line" x1="60" y1="137" x2="420" y2="137"/>
+  <text class="role" x="60" y="182">Data Science · Machine Learning</text>
+</svg>
