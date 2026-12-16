@@ -22,5 +22,5 @@
   <circle class="dot d2" cx="930" cy="60" r="4"/>
   <text class="name" x="60" y="115">Habiba Mohamed</text>
   <line class="line" x1="60" y1="137" x2="420" y2="137"/>
-  <text class="role" x="60" y="182">Data Science · Machine Learning</text>
+  <text class="role" x="60" y="182">Machine Learning . Data Science</text>
 </svg>
