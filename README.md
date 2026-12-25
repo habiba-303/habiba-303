@@ -25,8 +25,7 @@ Second-year Data Science student at Alexandria University. Outside college, I te
 
 | Project | What it does | Tech |
 |---|---|---|
-| [Telco Customer Churn Classifier](https://github.com/habiba-303/REPO-NAME) | Compares 6 classifiers to flag customers likely to leave, chosen by F1 because churners are ~26% of the data. Includes a Streamlit app. | Python, scikit-learn, Streamlit |
-| [SmartGym](https://github.com/habiba-303/REPO-NAME) (team project) | Built the classification part of the team's ML project. | Python, scikit-learn |
+| [SmartGym](https://github.com/habiba-303/Workout_Coach_AI) (team project) | Built the classification part of the team's ML project. | Python, scikit-learn |
 
 ## Currently
 - Learning Deep Learning
